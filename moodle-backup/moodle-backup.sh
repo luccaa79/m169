@@ -11,16 +11,16 @@ print_cmsg() {
 
 if [[ -f "./.env" ]]; then
   source "./.env"
-  print_cmsg ".env-Datei im lokalen Verzeichnis gefunden und geladen."
+  print_cmsg ".env-Datei wurde im lokalen Verzeichnis gefunden und geladen."
 else
-  print_cmsg ".env-Datei wurde im lokalen Verzeichnis nicht gefunden. Beende Skript."
+  print_cmsg ".env-Datei wurde im lokalen Verzeichnis nicht gefunden. Beende das Skript."
   exit 1
 fi
 
 MODE="interactive"
 LOG_FILE="$LOG_DIR/moodle-backup/running-backup.log"
 
-printf '\033[38;5;33mMoodle Docker Sicherungs-Tool\n-------------------------------\n\033[0m'
+printf '\033[38;5;33mMoodle-Docker-Sicherungswerkzeug\n-------------------------------\n\033[0m'
 
 case "$1" in
   --db-only)
@@ -49,7 +49,7 @@ esac
 if [[ "$MODE" != "interactive" ]]; then
   case "$MODE" in
     full)
-      print_cmsg "Modus: Vollständiges Backup (DB + Moodle-Dateien)" | tee -a "$LOG_FILE"
+      print_cmsg "Modus: Vollständige Sicherung (DB + Moodle-Dateien)" | tee -a "$LOG_FILE"
       ;;
     db)
       print_cmsg "Modus: Nur Datenbank" | tee -a "$LOG_FILE"
@@ -62,7 +62,7 @@ fi
 
 if [[ "$MODE" == "interactive" ]]; then
   OPTIONS=(
-    "Vollständiges Backup (DB + moodledata)"
+    "Vollständige Sicherung (DB + moodledata)"
     "Nur Datenbank"
     "Nur moodledata"
     "Beenden"
@@ -80,8 +80,8 @@ EOF
     1) MODE="full" ;;
     2) MODE="db" ;;
     3) MODE="moodle" ;;
-    4) echo "Beende..."; exit 0 ;;
-    *) echo "Ungültige Auswahl. Beende."; exit 0 ;;
+    4) echo "Beende das Skript..."; exit 0 ;;
+    *) echo "Ungültige Auswahl. Beende das Skript."; exit 0 ;;
   esac
 fi
 
@@ -138,10 +138,10 @@ if [[ "$MODE" == "moodle" || "$MODE" == "full" ]]; then
 fi
 
 if tar -czf "$BACKUP_DIR/$FILENAME" -C "$TMP_DIR" "${FILES_TO_ARCHIVE[@]}"; then
-  print_cmsg "Backup abgeschlossen: $BACKUP_DIR/$FILENAME" | tee -a "$LOG_FILE"
+  print_cmsg "Sicherung abgeschlossen: $BACKUP_DIR/$FILENAME" | tee -a "$LOG_FILE"
   rm -rf "$TMP_DIR"
 else
-  echo "Fehler: Backup konnte nicht erstellt werden. Temporäre Dateien bleiben zur Analyse in $TMP_DIR."
+  echo "Fehler: Sicherung konnte nicht erstellt werden. Temporäre Dateien bleiben zur Analyse in $TMP_DIR."
 fi
 
 mv "$LOG_FILE" "$LOG_DIR/moodle-backup/$FILENAME.log"
