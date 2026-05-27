@@ -14,7 +14,7 @@ services:
       - moodle-net
 
   moodle:
-    image: moodle-custom:latest
+    image: moodle:4.2
     container_name: ${CONTAINER_MOODLE}
     restart: always
     ports:
