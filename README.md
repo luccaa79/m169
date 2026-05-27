@@ -48,3 +48,5 @@ Anschliessend kann das Installationsskript gestartet werden:
 ```bash
 ./install.sh
 ```
+
+## 👋 3 Ausgangslage
