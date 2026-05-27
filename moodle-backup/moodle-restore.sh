@@ -11,13 +11,13 @@ print_cmsg() {
 
 if [[ -f "./.env" ]]; then
   source "./.env"
-  print_cmsg ".env-Datei im lokalen Verzeichnis gefunden und geladen."
+  print_cmsg ".env-Datei wurde im lokalen Verzeichnis gefunden und geladen."
 else
-  print_cmsg ".env-Datei wurde im lokalen Verzeichnis nicht gefunden. Beende Skript."
+  print_cmsg ".env-Datei wurde im lokalen Verzeichnis nicht gefunden. Beende das Skript."
   exit 1
 fi
 
-printf '\033[38;5;33mMoodle Docker Wiederherstellungs-Tool\n-------------------------------\n\033[0m'
+printf '\033[38;5;33mMoodle-Docker-Wiederherstellungswerkzeug\n-------------------------------\n\033[0m'
 
 BACKUPS=($(ls -1t "$BACKUP_DIR"/*.tar.gz | head -n 20))
 
@@ -28,20 +28,20 @@ EOF
 
 echo
 
-read -p "Gib die Nummer des Backups ein, das du wiederherstellen möchtest (0 zum Beenden): " SELECTION
+read -p "Gib die Nummer der Sicherung ein, die du wiederherstellen möchtest (0 zum Beenden): " SELECTION
 
 if [[ "$SELECTION" == "0" ]]; then
-  echo "Beende..."
+  echo "Beende das Skript..."
   exit 0
 fi
 
 if ! [[ "$SELECTION" =~ ^[0-9]+$ ]] || (( SELECTION < 1 || SELECTION > ${#BACKUPS[@]} )); then
-  print_cmsg "Ungültige Auswahl. Beende."
+  print_cmsg "Ungültige Auswahl. Beende das Skript."
   exit 1
 fi
 
 BACKUP_FILE="${BACKUPS[$((SELECTION-1))]}"
-print_cmsg "Ausgewähltes Backup: $BACKUP_FILE"
+print_cmsg "Ausgewählte Sicherung: $BACKUP_FILE"
 
 print_cmsg "Stoppe Webserver im Container '$CONTAINER_MOODLE'..."
 docker exec "$CONTAINER_MOODLE" service apache2 stop
@@ -56,7 +56,7 @@ if [[ -d "$TMP_DIR/moodle" ]]; then
   docker cp "$TMP_DIR/moodle" "$CONTAINER_MOODLE":/var/www/html
   docker exec "$CONTAINER_MOODLE" chown -R www-data:www-data /var/www/html
 else
-  print_cmsg "Keine Moodle-Webdateien im Backup gefunden. Datei-Wiederherstellung wird übersprungen."
+  print_cmsg "Keine Moodle-Webdateien in der Sicherung gefunden. Überspringe Datei-Wiederherstellung."
 fi
 
 if [[ -f "$TMP_DIR/db.sql" ]]; then
@@ -64,7 +64,7 @@ if [[ -f "$TMP_DIR/db.sql" ]]; then
   cat "$TMP_DIR/db.sql" | docker exec -i "$CONTAINER_DB" \
     bash -c "mysql -u$MYSQL_ROOT_USER -p'$MYSQL_ROOT_PASSWORD' $MYSQL_DATABASE"
 else
-  print_cmsg "Kein Datenbank-Dump im Backup gefunden. Datenbank-Wiederherstellung wird übersprungen."
+  print_cmsg "Kein Datenbank-Dump in der Sicherung gefunden. Überspringe Datenbank-Wiederherstellung."
 fi
 
 rm -rf "$TMP_DIR"
@@ -74,4 +74,4 @@ docker exec "$CONTAINER_MOODLE" service apache2 start
 
 print_cmsg "Wiederherstellung abgeschlossen."
 
-echo -e "\e[1;91mBitte starte Docker Compose neu\e[0m"
+echo -e "\e[1;91mBitte Docker Compose neu starten\e[0m"
