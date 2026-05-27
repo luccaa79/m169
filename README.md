@@ -149,6 +149,88 @@ Alle definierten Testfälle wurden erfolgreich durchgeführt. Die Grundfunktiona
 
 ---
 
+### Einführungsvorgehen
+
+Die Einführung erfolgt schrittweise in mehreren Phasen. Es ist darauf zu achten, dass die Einführung genau nach dieser Reihenfolge durchgeführt wird:
+
+1. Vorbereitung der Zielumgebung
+2. Sicherung der bestehenden Moodle-Datenbank
+3. Migration der Daten
+4. Funktionstests
+5. Produktive Freischaltung
+6. Abschlusskontrolle
+
+---
+
+### Einführungsmassnahmen
+
+- Backup der alten Moodle-Instanz erstellt
+- Neue Serverumgebung vorbereitet
+- Benutzerkonten migriert
+- Datenbank geprüft
+- Webzugriff getestet
+- Funktionstests durchgeführt
+
+---
+
+### Einführungsplan
+
+Hier wird der Einführungsplan vorgestellt, den es zu beachten gilt. Als erstes sind die Meileinsteine deklariert, die erreicht werden müssen, um das Projekt sauber und ohne Probleme abschliessen zu können. Anschliessend wir die Detailplanung dargestellt.
+
+| Meilenstein | zu erreichender Status |
+|---|---|
+| Server vorbereitet | ✅ Abgeschlossen |
+| Backup erstellt | ✅ Abgeschlossen |
+| Daten migriert | ✅ Abgeschlossen |
+| Tests erfolgreich | ✅ Abgeschlossen |
+| Plattform freigegeben | ✅ Abgeschlossen |
+
+#### Detailplanung
+
+Vorbereitung:
+
+- Installation der neuen Moodle-Umgebung
+- Konfiguration der Datenbank
+- Netzwerkzugriffe konfigurieren
+
+Migration:
+
+- Export der alten Datenbank
+- Import in neue Umgebung
+- Kontrolle der Benutzerdaten
+
+Testphase:
+
+- Anmeldung testen
+- Benutzerkonten prüfen
+- Erreichbarkeit kontrollieren
+
+---
+
+### Abnahmeorganisation
+
+Die Abnahme erfolgt nach einer erfolgreichen Durchführung aller zuvor definierten Testfälle.
+
+#### Abnahmekriterien
+
+- Benutzeranmeldung funktioniert
+- Benutzerkonten wurden korrekt übernommen
+- Moodle-Weboberfläche ist erreichbar
+- Keine kritischen Fehler vorhanden
+
+#### Verantwortlichkeiten
+
+| Rolle | Aufgabe |
+|---|---|
+| Projektleiter | Organisation der Migration |
+| Tester | Durchführung der Funktionstests |
+| Auftraggeber | Endabnahme der migrierten Moodle-Instanz. |
+
+---
+
+
+
+
 
 
 
