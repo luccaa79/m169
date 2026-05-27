@@ -124,7 +124,7 @@ In der Datenbank befand sich aber nur ein Benutzer, nicht wie vermutet mehrere. 
 
 Die Moodle-Weboberfläche ist über den Browser erreichbar.
 Der Zugriff funktioniert ohne Fehler oder auffällige Ladeprobleme.
-Die Fnktionalität der Plattform ist erfolgreich.
+Die Funktionalität der Plattform ist erfolgreich.
 
 ---
 
