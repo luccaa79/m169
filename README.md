@@ -128,6 +128,24 @@ Die Funktionalität der Plattform ist erfolgreich.
 
 ---
 
+### Testprotokoll
+
+| Datum | Tester | Testfall | Ergebnis |
+|---|---|---|---|
+| 27.05.2026 | Luca Vatrella | Benutzeranmeldung | Erfolgreich |
+| 27.05.2026 | Luca Vatrella | Benutzerkonten Übernahme | Erfolgreich |
+| 27.05.2026 | Luca Vatrella | Erreichbarkeit der Weboberfläche | Erfolgreich |
+
+#### Zusammenfassung
+
+Alle definierten Testfälle wurden erfolgreich durchgeführt. Die Grundfunktionalitäten der Moodle-Migration funktionieren korrekt. Es wurden keine kritischen Fehler festgestellt.
+
+#### Empfehlungen
+
+- Durchführung späterer Lasttests
+- Durchführung von Sicherheitstests
+
+---
 
 
 
