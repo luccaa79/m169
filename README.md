@@ -84,6 +84,12 @@ Testfall 1 – Benutzeranmeldung
 | Ergebnis | Erfolgreich, dem angemeldeten Benutzer werden die Moodle-Kurse angezeigt. |
 | Status | Bestanden |
 
+#### Fazit
+
+Die Benutzeranmeldung funktioniert wie erwartet.
+Es wurden keine Abweichungen festgestellt.
+Die Funktion kann produktiv eingesetzt werden.
+
 ---
 
 Testfall 2 – Benutzerkontenmigration
@@ -96,6 +102,12 @@ Testfall 2 – Benutzerkontenmigration
 | Ergebnis | Daten stimmen mit alter Moodle-Datenbank überein. Es wurde aber nur ein einzige Benutzer übernommen. Mehr als dieser Benutzer war nicht in der Datenbank vorhanden. |
 | Status | Bestanden |
 
+#### Fazit
+
+Die Benutzerdaten wurden korrekt aus der alten Moodle-Datenbank übernommen.
+Es konnten keine fehlerhaften oder fehlenden Daten festgestellt werden.
+In der Datenbank befand sich aber nur ein Benutzer, nicht wie vermutet mehrere. Dies ist eine kleine, aber feine Abweichung.
+
 ---
 
 Testfall 3 – Erreichbarkeit
@@ -107,6 +119,16 @@ Testfall 3 – Erreichbarkeit
 | Testmethode | Manueller Test |
 | Ergebnis | Zugriff erfolgreich, die Moodle-Weboberfläche wird angezeigt. |
 | Status | Bestanden |
+
+#### Fazit
+
+Die Moodle-Weboberfläche ist über den Browser erreichbar.
+Der Zugriff funktioniert ohne Fehler oder auffällige Ladeprobleme.
+Die Fnktionalität der Plattform ist erfolgreich.
+
+---
+
+
 
 
 
