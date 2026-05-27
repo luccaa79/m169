@@ -1,6 +1,6 @@
 services:
   db:
-    image: mariadb:10.6
+    image: mariadb:${MARIADB_VERSION:-10.6}
     container_name: moodle-db-migration
     restart: always
     environment:
@@ -10,7 +10,7 @@ services:
       MYSQL_PASSWORD: ${MYSQL_PASSWORD}
     volumes:
       - db_data:/var/lib/mysql
-      - ${INSTALL_DIR}/dumps/migration:/docker-entrypoint-initdb.d
+      - ${INSTALL_DIR}/dumps/migration:/docker-entrypoint-initdb.d:ro
     networks:
       - moodle-net
 
@@ -20,11 +20,18 @@ services:
     restart: always
     ports:
       - "80:80"
+    environment:
+      MYSQL_DATABASE: ${MYSQL_DATABASE}
+      MYSQL_USER: ${MYSQL_USER}
+      MYSQL_PASSWORD: ${MYSQL_PASSWORD}
+      MOODLE_WWWROOT: ${MOODLE_WWWROOT:-http://localhost}
+    volumes:
+      - ${INSTALL_DIR}/moodledata:/var/www/moodledata
     depends_on:
       - db
     networks:
       - moodle-net
-      
+
   phpmyadmin:
     image: phpmyadmin/phpmyadmin:latest
     container_name: pma-migration
@@ -33,7 +40,6 @@ services:
       - "8081:80"
     environment:
       PMA_HOST: db
-      PMA_PORT: 3306
       PMA_USER: ${MYSQL_USER}
       PMA_PASSWORD: ${MYSQL_PASSWORD}
     depends_on:
@@ -46,4 +52,3 @@ volumes:
 
 networks:
   moodle-net:
-    driver: bridge
