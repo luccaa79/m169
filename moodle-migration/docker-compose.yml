@@ -21,6 +21,8 @@ services:
       - "80:80"
     depends_on:
       - db
+    volumes:
+      - moodledata:/var/www/moodledata
     networks:
       - moodle-net
 
@@ -31,3 +33,5 @@ networks:
 volumes:
   db_data:
     name: moodle-migration_db_data
+  moodledata:
+    name: moodle-migration_moodledata
