@@ -70,6 +70,8 @@ Für die Durchführung der Tests werden die folgenden Testmethoden verwendet:
 
 Bei den Tests wurden bewusst einige Sachen nicht getestet. Dazu zählen allgemeine Lasttests mit vielen gleichzeitig angemeldeten Benutzern, Sicherheitstest, oder individuelle Spezialfälle der Benutzer.
 
+---
+
 ### Testfälle
 
 Testfall 1 – Benutzeranmeldung
