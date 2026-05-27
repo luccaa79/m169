@@ -49,4 +49,8 @@ Anschliessend kann das Installationsskript gestartet werden:
 ./install.sh
 ```
 
-## 👋 3 Ausgangslage
+## 👋 3 Einführung
+
+
+
+
