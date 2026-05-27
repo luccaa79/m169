@@ -70,5 +70,42 @@ Für die Durchführung der Tests werden die folgenden Testmethoden verwendet:
 
 Bei den Tests wurden bewusst einige Sachen nicht getestet. Dazu zählen allgemeine Lasttests mit vielen gleichzeitig angemeldeten Benutzern, Sicherheitstest, oder individuelle Spezialfälle der Benutzer.
 
+### Testfälle
+
+Testfall 1 – Benutzeranmeldung
+
+| Bereich | Beschreibung |
+|---|---|
+| Prüfung | Benutzer kann sich mit Benutzername und Passwort anmelden. |
+| Erwartetes Ergebnis | Anmeldung funktioniert und Benutzer landet auf seiner Seite. |
+| Testmethode | Funktionstest |
+| Ergebnis | Erfolgreich, dem angemeldeten Benutzer werden die Moodle-Kurse angezeigt. |
+| Status | Bestanden |
+
+---
+
+Testfall 2 – Benutzerkontenmigration
+
+| Bereich | Beschreibung |
+|---|---|
+| Prüfung | Benutzerkonten wurden korrekt übernommen. |
+| Erwartetes Ergebnis | Namen, E-Mail-Adressen und weitere Daten stimmen. |
+| Testmethode | Funktionstest, Vergleichstest |
+| Ergebnis | Daten stimmen mit alter Moodle-Datenbank überein. Es wurde aber nur ein einzige Benutzer übernommen. Mehr als dieser Benutzer war nicht in der Datenbank vorhanden. |
+| Status | Bestanden |
+
+---
+
+Testfall 3 – Erreichbarkeit
+
+| Bereich | Beschreibung |
+|---|---|
+| Prüfung | Moodle-Weboberfläche ist erreichbar. |
+| Erwartetes Ergebnis | Benutzer kann problemlos zugreifen. |
+| Testmethode | Manueller Test |
+| Ergebnis | Zugriff erfolgreich, die Moodle-Weboberfläche wird angezeigt. |
+| Status | Bestanden |
+
+
 
 
