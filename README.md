@@ -54,6 +54,8 @@ Anschliessend kann das Installationsskript gestartet werden:
 In dem folgenden Abschnitt wird die Einführung der neuen Moodle-Instanz nach der Migration vorgenommen. Zuerst werden die Abnahmetests dokumentiert. Anschliessend wird das Einführungsvorgehen, die Einführungsmassnahmen und der Einführungsplan vorgezeigt. Zum Schluss erfolgt eine
 Reflexion aller Teilnehmenden an diesem Projekt. Dort werden wir unsere persönliche Meinung und unser Gefühl zu diesem Projekt äussern.
 
+---
+
 ### Testplan
 
 Die Migration der Benutzerkonten sowie die Erreichbarkeit und Funktionalität der neuen Moodle-Instanz werden getestet. Dabei wird folgendermassen vorgegangen:
