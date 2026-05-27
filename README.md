@@ -235,16 +235,16 @@ Die Abnahme erfolgt nach einer erfolgreichen Durchführung aller zuvor definiert
 
 Zum Schluss erfolgt eine Reflexion aller Teilnehmenden an diesem Projekt. Hier werden wir unsere persönliche Meinung und unser Gefühl zu diesem Projekt äussern.
 
-Jon Gisler: Ich habe im Projekt vor allem bei der Kontrolle geholfen und verschiedene Arbeiten überprüft. Dadurch konnten kleinere Fehler noch rechtzeitig erkannt werden. Positiv fand ich, dass ich das Team unterstützen konnte, wo Hilfe gebraucht wurde.
+** Jon Gisler: ** Ich habe im Projekt vor allem bei der Kontrolle geholfen und verschiedene Arbeiten überprüft. Dadurch konnten kleinere Fehler noch rechtzeitig erkannt werden. Positiv fand ich, dass ich das Team unterstützen konnte, wo Hilfe gebraucht wurde.
 Beim nächsten Projekt möchte ich mich aktiver an den Hauptaufgaben beteiligen und früher mehr Verantwortung übernehmen.
 
-Nico Frei: Ich habe im Projekt viele unterschiedliche Aufgaben übernommen und oft dort geholfen, wo gerade Unterstützung nötig war. Besonders gut fand ich die Zusammenarbeit im Team und dass wir gemeinsam Lösungen finden konnten.
+** Nico Frei: ** Ich habe im Projekt viele unterschiedliche Aufgaben übernommen und oft dort geholfen, wo gerade Unterstützung nötig war. Besonders gut fand ich die Zusammenarbeit im Team und dass wir gemeinsam Lösungen finden konnten.
 Teilweise waren die Leitfragen und Anforderungen aber etwas unklar, weshalb man manchmal nicht genau wusste, was eigentlich erwartet wird. Beim nächsten Mal würde ich offene Fragen früher ansprechen und genauer klären.
 
-Kubilay Yildiz: Ich war hauptsächlich für die Dokumentation zuständig und habe darauf geachtet, dass die Arbeitsschritte und Tests sauber festgehalten werden. Positiv war, dass dadurch eine übersichtliche Dokumentation entstanden ist.
+** Kubilay Yildiz: ** Ich war hauptsächlich für die Dokumentation zuständig und habe darauf geachtet, dass die Arbeitsschritte und Tests sauber festgehalten werden. Positiv war, dass dadurch eine übersichtliche Dokumentation entstanden ist.
 In Zukunft würde ich die Dokumentation noch direkter während der Arbeit führen, damit weniger nachgetragen werden muss.
 
-Luca Vatrella: Ich war hauptsächlich für das Funktionieren des Skripts verantwortlich und habe mich um die technischen Probleme gekümmert. Es war gut zu sehen, dass die wichtigsten Funktionen am Ende zuverlässig funktioniert haben.
+** Luca Vatrella: ** Ich war hauptsächlich für das Funktionieren des Skripts verantwortlich und habe mich um die technischen Probleme gekümmert. Es war gut zu sehen, dass die wichtigsten Funktionen am Ende zuverlässig funktioniert haben.
 Für ein nächstes Projekt würde ich technische Tests noch früher durchführen und mich noch enger mit dem Team absprechen.
 
 
