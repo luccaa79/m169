@@ -62,6 +62,13 @@ Die Migration der Benutzerkonten sowie die Erreichbarkeit und Funktionalität de
 - Migration der Benutzerkonten
 - Erreichbarkeit
 
+Für die Durchführung der Tests werden die folgenden Testmethoden verwendet:
+
+- Funktionstest
+- Vergleichstest
+- Manueller Test
+
+Bei den Tests wurden bewusst einige Sachen nicht getestet. Dazu zählen allgemeine Lasttests mit vielen gleichzeitig angemeldeten Benutzern, Sicherheitstest, oder individuelle Spezialfälle der Benutzer.
 
 
 
