@@ -74,7 +74,7 @@ Bei den Tests wurden bewusst einige Sachen nicht getestet. Dazu zählen allgemei
 
 ### Testfälle
 
-Testfall 1 – Benutzeranmeldung
+#### Testfall 1 – Benutzeranmeldung
 
 | Bereich | Beschreibung |
 |---|---|
@@ -92,7 +92,7 @@ Die Funktion kann produktiv eingesetzt werden.
 
 ---
 
-Testfall 2 – Benutzerkontenmigration
+#### Testfall 2 – Benutzerkontenmigration
 
 | Bereich | Beschreibung |
 |---|---|
@@ -110,7 +110,7 @@ In der Datenbank befand sich aber nur ein Benutzer, nicht wie vermutet mehrere. 
 
 ---
 
-Testfall 3 – Erreichbarkeit
+#### Testfall 3 – Erreichbarkeit
 
 | Bereich | Beschreibung |
 |---|---|
